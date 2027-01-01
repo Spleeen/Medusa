@@ -6,7 +6,7 @@ Press <kbd>Left Alt</kbd> + <kbd>4</kbd>, click the window, then paste with <kbd
 
 | Hover preview (simulated) | Copied image |
 | :---: | :---: |
-| ![Blue highlight over the selected Medusa settings window](.github/selection-dark.png) | ![The same window with its shadow and no highlight](.github/capture-dark.png) |
+| ![Blue highlight over the selected Medusa settings window](.github/selection-dark-en.png) | ![The same window with its shadow and no highlight](.github/capture-dark-en.png) |
 
 Check the image before sharing. It can include content you couldn’t see on screen.
 
