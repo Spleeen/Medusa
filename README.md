@@ -1,15 +1,17 @@
 # Medusa
 
-Copy a window without moving the others out of the way.
+Copy a whole window, even when another one covers part of it.
+
+[Download the source](https://github.com/Spleeen/Medusa/archive/refs/heads/master.zip) | [Build on Windows x64](GUIDE.md#build-on-windows) | [What's new in 1.3.0](CHANGELOG.md)
 
 Press <kbd>Left Alt</kbd> + <kbd>4</kbd> and click the window you want.
 
-![Three overlapping windows. The highlighted settings window sits behind a packing list that covers its Cancel button.](.github/window-selection.png)
+![Medusa highlights the Settings window. A packing list covers its lower right corner.](.github/window-selection.png)
 
-**Paste with <kbd>Ctrl</kbd> + <kbd>V</kbd>.** You get the entire window, including the part behind the packing list.
+Paste with <kbd>Ctrl</kbd> + <kbd>V</kbd>. Even the **Cancel** button behind the packing list comes through.
 
-<p align="center"><img src=".github/copied-window.png" alt="The copied window with the Cancel button visible, no other windows and no cursor."></p>
+<p align="center"><img src=".github/copied-window.png" width="561" alt="The pasted Settings window, with both Save and Cancel visible and no trace of the packing list."></p>
 
-*Windows x64. Demo desktop with simulated hover and a real Medusa capture.*
+*Demo desktop with a simulated hover. The second image is an actual Medusa capture.*
 
-[Report an issue](https://github.com/Spleeen/Medusa/issues)
+[Settings and troubleshooting](GUIDE.md#using-medusa) | [Report a bug](https://github.com/Spleeen/Medusa/issues/new/choose) | [Third-party notices](THIRD_PARTY.md)
