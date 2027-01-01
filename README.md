@@ -2,19 +2,15 @@
 
 **Take Mac-style window screenshots on Windows.** Press <kbd>Left Alt</kbd> + <kbd>4</kbd>, click a window and paste it into a message, a slide or a guide. Medusa cuts neatly around the edges and adds a soft shadow on a transparent background.
 
-**[Download the source ZIP](https://github.com/Spleeen/Medusa/archive/refs/heads/master.zip)** | [Build for Windows x64](GUIDE.md#build-on-windows) | [What’s new in 1.3.0](CHANGELOG.md)
+**[Download the source ZIP](https://github.com/Spleeen/Medusa/archive/refs/heads/master.zip)** | [Build for Windows](GUIDE.md#build-on-windows) | [What’s new in 1.3.0](CHANGELOG.md)
 
-## Leave everything open
+Tested on Windows 11 (build 26200.5622).
 
-You’re showing a friend where to change the volume in VLC. Your notes are covering the slider. Leave them there.
+## Copy a window without clearing your desktop
 
-Press <kbd>Left Alt</kbd> + <kbd>4</kbd> on the number row. The desktop freezes. Point at any visible part of VLC and it turns blue.
+Need a screenshot of a settings panel for a quick reply? Leave the other windows where they are. Press <kbd>Left Alt</kbd> + <kbd>4</kbd> on the number row. The desktop freezes while you choose.
 
-![VLC highlighted on a Windows desktop with Chrome, Medusa settings and movie night notes in Sublime Text covering the volume slider.](.github/window-selection.png)
-
-**Click once, then paste with <kbd>Ctrl</kbd> + <kbd>V</kbd>.** Here’s the whole player, right down to the volume slider. Your notes and browser tabs stay on your desktop.
-
-<p align="center"><img src=".github/copied-window.png" width="640" alt="The captured VLC window with its volume slider fully visible at the bottom right and a soft shadow around the frame."></p>
+Point at any visible part of the window. When it turns blue, click once. **Paste with <kbd>Ctrl</kbd> + <kbd>V</kbd>** to share the whole window, including the parts covered by other apps.
 
 ## Drop it straight into a document
 
@@ -27,13 +23,6 @@ Paste into an app that supports transparency and the background of your slide or
 ## Language and appearance
 
 Medusa starts when you sign in. Click the eye in the Windows notification area to change the language or choose **Light**, **Dark** or **Use system setting**. To switch from French, choose **English** under **Langue**, then click **Save**.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset=".github/settings-dark.png">
-  <img src=".github/settings-light.png" width="490" alt="Medusa’s language, appearance and shortcut settings.">
-</picture>
-
-*Captured on a Windows test desktop with [VLC](https://www.videolan.org/vlc/), Chrome, Sublime Text and Medusa 1.3.0. The pointer position is simulated. The second image is the unedited output from Medusa.*
 
 [Settings and troubleshooting](GUIDE.md#using-medusa) | [Report a bug](https://github.com/Spleeen/Medusa/issues/new/choose)
 
