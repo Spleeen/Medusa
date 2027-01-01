@@ -1,0 +1,42 @@
+// Date : 01/01/2027
+// Ressources Win32 de Medusa.
+#include <windows.h>
+1 ICON "app.ico"
+1 VERSIONINFO
+FILEVERSION @NUM@,0
+PRODUCTVERSION @NUM@,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "040c04b0"
+  BEGIN
+   VALUE "ProductName","Medusa"
+   VALUE "FileDescription","Medusa"
+   VALUE "CompanyName","Nicolas Richard"
+   VALUE "FileVersion","@VERSION@"
+   VALUE "ProductVersion","@VERSION@"
+   VALUE "OriginalFilename","Medusa.exe"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation",0x040c,1200
+ END
+END
+1 24 "medusa.manifest"
+101 DIALOGEX 0,0,278,155
+STYLE DS_SETFONT | DS_CENTER | WS_CAPTION | WS_SYSMENU | WS_POPUP | DS_MODALFRAME
+CAPTION "Medusa"
+FONT 9,"Segoe UI"
+BEGIN
+ LTEXT "Langue",110,14,18,80,12
+ COMBOBOX 120,100,15,164,76,CBS_DROPDOWNLIST | WS_TABSTOP | WS_VSCROLL
+ LTEXT "Apparence",111,14,46,80,12
+ COMBOBOX 121,100,43,164,80,CBS_DROPDOWNLIST | WS_TABSTOP | WS_VSCROLL
+ LTEXT "Alt + 4",112,14,76,250,32
+ LTEXT "Version @VERSION@",113,14,125,94,12
+ DEFPUSHBUTTON "Enregistrer",IDOK,120,120,69,21
+ PUSHBUTTON "Annuler",IDCANCEL,195,120,69,21
+END
