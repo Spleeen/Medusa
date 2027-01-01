@@ -3,6 +3,7 @@ autotests = false
 name = "medusa"
 version = "1.3.0"
 edition = "2024"
+license = "GPL-3.0-only"
 [[bin]]
 name = "medusa"
 path = "main.rs"
