@@ -1,0 +1,9 @@
+/Build/
+/Sources/target/
+**/__pycache__/
+*.log
+*.tmp
+.env
+.vs/
+.DS_Store
+Thumbs.db
