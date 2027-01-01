@@ -10,7 +10,13 @@ Install [MSYS2](https://www.msys2.org/). In the **UCRT64** shell, install the bu
 pacman -S --needed mingw-w64-ucrt-x86_64-rust mingw-w64-ucrt-x86_64-gcc mingw-w64-ucrt-x86_64-binutils mingw-w64-ucrt-x86_64-python
 ```
 
-Open PowerShell in the extracted project folder. Adjust the first line if you installed MSYS2 elsewhere.
+To compile the app without installing it, run this from the repository root in UCRT64.
+
+```sh
+cargo build --release --locked --manifest-path Sources/Cargo.toml
+```
+
+The default output is `Sources/target/release/medusa.exe`. This is the app itself. To run the tests and create the installer, open PowerShell in the extracted project folder. Adjust the first line if you installed MSYS2 elsewhere.
 
 ```powershell
 $env:Path = "C:\msys64\ucrt64\bin;$env:Path"
