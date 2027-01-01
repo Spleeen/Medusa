@@ -1,13 +1,15 @@
 # Medusa
 
-Copy a window to the clipboard, even when another window covers part of it.
+Copy a window without moving the others out of the way.
 
-Press <kbd>Left Alt</kbd> + <kbd>4</kbd>, click the window, then paste with <kbd>Ctrl</kbd> + <kbd>V</kbd>. Press <kbd>Esc</kbd> to cancel.
+Press <kbd>Left Alt</kbd> + <kbd>4</kbd> and click the window you want.
 
-| Hover preview (simulated) | Copied image |
-| :---: | :---: |
-| ![Blue highlight over the selected Medusa settings window](.github/selection-dark-en.png) | ![The same window with its shadow and no highlight](.github/capture-dark-en.png) |
+![Three overlapping windows. The highlighted settings window sits behind a packing list that covers its Cancel button.](.github/window-selection.png)
 
-Check the image before sharing. It can include content you couldn’t see on screen.
+**Paste with <kbd>Ctrl</kbd> + <kbd>V</kbd>.** You get the entire window, including the part behind the packing list.
 
-Windows x64. No public download yet. [Report an issue](https://github.com/Spleeen/Medusa/issues)
+<p align="center"><img src=".github/copied-window.png" alt="The copied window with the Cancel button visible, no other windows and no cursor."></p>
+
+*Windows x64. Demo desktop with simulated hover and a real Medusa capture.*
+
+[Report an issue](https://github.com/Spleeen/Medusa/issues)
