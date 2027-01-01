@@ -1,34 +1,39 @@
 # Medusa
 
-**Copy a single window on Windows as easily as you would on a Mac.** Press <kbd>Left Alt</kbd> + <kbd>4</kbd>, click the window and paste it into your guide, slides or chat. The edges are clean, the background is transparent and there’s a soft shadow around the window.
+**Take Mac-style window screenshots on Windows.** Press <kbd>Left Alt</kbd> + <kbd>4</kbd>, click a window and paste it into a message, a slide or a guide. Medusa cuts neatly around the edges and adds a soft shadow on a transparent background.
 
 **[Download the source ZIP](https://github.com/Spleeen/Medusa/archive/refs/heads/master.zip)** | [Build for Windows x64](GUIDE.md#build-on-windows) | [What’s new in 1.3.0](CHANGELOG.md)
 
-<p align="center">
-  <img src=".github/window-selection.png" width="54%" alt="Medusa highlights VLC in blue. The Settings window covers the volume slider.">
-  <img src=".github/copied-window.png" width="44%" alt="The screenshot on the clipboard contains just VLC, including the volume slider and a soft shadow.">
-</p>
+## Leave everything open
 
-**Notice the volume slider?** It’s hidden behind Settings on the desktop, but it’s right there in the screenshot. You can leave both windows where they are and skip the cropping.
+You’re showing a friend where to change the volume in VLC. Your notes are covering the slider. Leave them there.
 
-## Try it
+Press <kbd>Left Alt</kbd> + <kbd>4</kbd> on the number row. The desktop freezes. Point at any visible part of VLC and it turns blue.
 
-1. Press <kbd>Left Alt</kbd> + <kbd>4</kbd> on the number row. Your desktop freezes while you choose.
-2. Point at any visible part of the window. When it turns blue, click once to copy it.
-3. Press <kbd>Ctrl</kbd> + <kbd>V</kbd> to paste. Check the parts that were hidden before sharing.
+![VLC highlighted on a Windows desktop with Chrome, Medusa settings and movie night notes in Sublime Text covering the volume slider.](.github/window-selection.png)
 
-Press <kbd>Esc</kbd> to cancel. Some protected windows and video players may return a blank image during playback.
+**Click once, then paste with <kbd>Ctrl</kbd> + <kbd>V</kbd>.** Here’s the whole player, right down to the volume slider. Your notes and browser tabs stay on your desktop.
 
-## Set it up once
+<p align="center"><img src=".github/copied-window.png" width="640" alt="The captured VLC window with its volume slider fully visible at the bottom right and a soft shadow around the frame."></p>
 
-Click the eye in the Windows notification area. To switch to English, choose **English** under **Langue**, then click **Save**. Medusa starts automatically the next time you sign in.
+## Drop it straight into a document
 
-<p align="center">
-  <img src=".github/settings-light.png" width="49%" alt="Medusa settings in light mode with English selected.">
-  <img src=".github/settings-dark.png" width="49%" alt="Medusa settings in dark mode with the shortcut and cancel instructions.">
-</p>
+Paste into an app that supports transparency and the background of your slide or page shows through around the window. You can skip the image editor.
 
-*The demo uses [VLC media player](https://www.videolan.org/vlc/) and Medusa 1.3.0 on a test desktop. The pointer position is simulated. Medusa captured the VLC window.*
+- **Changed your mind?** Press <kbd>Esc</kbd> or right-click to cancel.
+- **Sharing a screenshot?** Check what was hidden first. Medusa can capture parts you couldn’t see.
+- **Getting a blank image?** Some protected windows and hardware-accelerated video don’t support capture.
+
+## Language and appearance
+
+Medusa starts when you sign in. Click the eye in the Windows notification area to change the language or choose **Light**, **Dark** or **Use system setting**. To switch from French, choose **English** under **Langue**, then click **Save**.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/settings-dark.png">
+  <img src=".github/settings-light.png" width="490" alt="Medusa’s language, appearance and shortcut settings.">
+</picture>
+
+*Captured on a Windows test desktop with [VLC](https://www.videolan.org/vlc/), Chrome, Sublime Text and Medusa 1.3.0. The pointer position is simulated. The second image is the unedited output from Medusa.*
 
 [Settings and troubleshooting](GUIDE.md#using-medusa) | [Report a bug](https://github.com/Spleeen/Medusa/issues/new/choose)
 
